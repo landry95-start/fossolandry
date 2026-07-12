@@ -1,0 +1,208 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    background: var(--header-color);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    position: fixed;
+}
+
+
+.mobile-menu{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-left: 10rem;
+}
+
+
+/*Logo*/
+
+.logo{
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.5px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.dev{
+    color: var(--dev-color);
+}
+
+.folio{
+    color: #7c3aed;
+}
+
+/*Liens de navigations */
+
+.nav-links ul{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.nav-links ul li{
+    list-style-type: none;
+}
+
+.nav-links ul li a{
+    color: var(--link-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*Social links*/
+
+.social-links ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.social-links ul li a{
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+/*Pour styliser les liens en fonction du lien ou on se trouve*/
+
+.nav_link{
+    position: relative;
+    color: white;
+}
+
+.nav_link::after{
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 2px;
+
+    background: #7c3aed;
+
+    transition: width .3s;
+}
+
+.nav_link.active::after {
+    width: 100%;
+}
+
+.button-Mode{
+    background-color: transparent;
+}
+
+.menu-amberger{
+    color: white;
+    background-color: transparent;
+    display: none;
+    cursor: pointer;
+}
+
+.dark-logo {
+    color: var(--logo-dark);
+}
+
+
+/*Forme Responsive*/
+
+/*Tablette*/
+
+@media screen and (max-width: 1023px) {
+   header{
+    padding: 1rem; 
+   }
+   .nav-links ul{
+    gap: 2rem;
+   }
+}
+
+/*Mobile*/
+
+@media screen and (max-width: 800px) {
+
+    @media (max-width:800px){
+
+    .mobile-menu{
+
+        position:fixed;
+        top:0;
+        right:-100%;      /* caché */
+
+        width:75%;
+        height:100vh;
+
+        background:#111;
+
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        gap: 2rem;
+
+        transition:right .4s ease;
+    }
+
+    .nav-links ul{
+        flex-direction:column;
+        gap:2rem;
+    }
+
+    .social-links ul{
+        flex-direction:column;
+        gap:1.5rem;
+    }
+
+    .mobile-menu.active{
+
+        right:0;
+
+    }
+
+    .menu-amberger{
+        display: block;
+        position:relative;
+        z-index:1001;
+    }
+
+}
+}
+
+
+
+
+
+
+/*
+
+Par defaut en flex-box un element a :
+
+flex : 0 1 auto; Donc garde juste la largeur necessaire pour son contenu
+
+Que represente chacun des ces valeurs :
+
+il s'agit en fait d'un raccourci pour 3 proprietes :
+
+--> flex-grow (1er valeur) : "Es-ce que tu as le droit de grandir s'il reste de la place ? 0=Non et 1=Oui"
+
+--> flex-shrink (2ieme valeur) : "Es-ce que tu as le droit de retrecir s'il manque de la place ? 0=Non et 1=Oui "
+
+--> flex-basis (3ieme valeur) : "Quelle est ta taille de depart avant de grandir ou retrecir ?"
+
+
+
+*/

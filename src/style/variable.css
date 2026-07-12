@@ -1,0 +1,108 @@
+:root{
+
+    --background-image:url('../../img/BackgroundDeFond.png');
+
+    /* Couleurs principales */
+    --primary: #7c3aed;
+    --primary-light: #A78BFA;
+    --folio-color : #7c3aed;
+
+    /* Couleurs du texte */
+    --text-primary: #ffffff;
+    --text-secondary: #94A3B8;
+
+    /* Couleurs de fond */
+    --background: #0f172a;
+    --background-alt: #0D1324;
+
+    /* Couleurs des surfaces */
+    --surface: rgb(30, 27, 75);
+
+    /* Bordures */
+    --border-light: #ffffff;
+    --border-primary: #7c3aed;
+
+    /* Ombres */
+    --shadow-primary: 0 0 25px #7c3aed;
+
+    /* Rayon des bordures */
+    --radius-sm: .5rem;
+    --radius-md: 1rem;
+    --radius-lg: 2rem;
+
+    /* Espacements */
+    --section-padding: 6rem;
+
+    --button-color : violet;
+
+    --header-color : rgba(11, 16, 32, 0.9);
+
+    --link-color : white;
+
+    --logo-dark : white;
+}
+
+[data-theme="light"] {
+
+    --text-primary: #111827;
+    --text-secondary: #475569;
+
+    --background: #ffffff;
+    --background-alt: #d3e2ec;
+
+    --surface: #e2e8f0;
+
+    --button-color : rgb(238, 41, 179);
+    
+    --background-image:url('../../src/img/backgroundClaire.jpeg');
+
+    --header-color: white;
+     
+    --link-color : black;
+
+    --logo-dark : black;
+
+    --dev-color : black;
+
+}
+
+[data-theme="dark"] {
+    --background-image:url('../../src/img/BackgroundDeFond.png');
+
+    /* Couleurs principales */
+    --primary: #7c3aed;
+    --primary-light: #A78BFA;
+    --dev-color : white;
+
+    /* Couleurs du texte */
+    --text-primary: #ffffff;
+    --text-secondary: #94A3B8;
+
+    /* Couleurs de fond */
+    --background: #0f172a;
+    --background-alt: #0D1324;
+
+    /* Couleurs des surfaces */
+    --surface: rgb(30, 27, 75);
+
+    /* Bordures */
+    --border-light: #ffffff;
+    --border-primary: #7c3aed;
+
+    /* Ombres */
+    --shadow-primary: 0 0 25px #7c3aed;
+
+    /* Rayon des bordures */
+    --radius-sm: .5rem;
+    --radius-md: 1rem;
+    --radius-lg: 2rem;
+
+    /* Espacements */
+    --section-padding: 6rem;
+
+    --header-color : rgba(11, 16, 32, 0.9);
+
+    --link-color : white;
+
+    --logo-dark : white;
+}

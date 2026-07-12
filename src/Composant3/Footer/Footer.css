@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/*Footer section*/
+
+.footer-section{
+    background-color: #0D1324;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 3rem 6rem;
+    gap: 2rem;
+}
+
+.footer-section h4{
+    color: white;
+}
+
+.footer-brand{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-descriptions{
+    color: #94A3B8;
+    font-size: 0.875rem;
+}
+
+
+.footer-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.footer-links ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.footer-links ul li a{
+    text-decoration: none;
+    color: #94A3B8;
+}
+
+
+.footer-social{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer-social-links ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.footer-social-links ul li a{
+    text-decoration: none;
+    color: #94A3B8;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-newsletter{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer-text{
+    color: #94A3B8;
+    font-size: 0.875rem;
+}
+
+.footer-input{
+    outline: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 0.5rem;
+    border: 2px solid #94A3B8;
+    background-color: transparent;
+}
+
+.footer-input::placeholder{
+    color: white;
+}
+
+.email-send{
+    display: flex;
+}
+
+.footer-plane{
+    background-color: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: none;
+}
+
+.footer-right{
+    background-color: rgb(43, 29, 107);
+    padding: 0.5rem 6rem;
+    color: #94A3B8;
+    text-align: center;
+}
+
+
+/*Mobile*/
+
+@media screen and (max-width: 800px) {
+    .footer-section {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .footer-icon{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
